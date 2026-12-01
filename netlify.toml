@@ -1,2 +1,8 @@
 [images]
   remote_images = ["https://images.unsplash.com/.*"]
+
+[[redirects]]
+  from = "/foto/*"
+  to = "https://images.unsplash.com/:splat"
+  status = 200
+  force = true
