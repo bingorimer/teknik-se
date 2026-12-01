@@ -238,7 +238,7 @@ footer a:hover{color:var(--ink)}
       <div><h4>Shop</h4><ul><li><a href="#">Frakt och leverans</a></li><li><a href="#">Returer</a></li><li><a href="#">Betalning</a></li><li><a href="#">Kundservice</a></li></ul></div>
       <div><h4>Teknik.se</h4><ul><li><a href="#">Om oss</a></li><li><a href="#">Annonsera</a></li><li><a href="#">Kontakt</a></li><li><a href="#">Integritet</a></li></ul></div>
     </div>
-    <div class="legal small"><span>© 2026 Teknik.se</span><span>Skiss. Artiklar, produkter och priser är exempelinnehåll. Foton: Unsplash.</span></div>
+    <div class="legal small"><span>© 2026 Teknik.se</span><span>Skiss. Artiklar, produkter och priser är exempelinnehåll. Foton: Unsplash och Fairphone.</span></div>
   </div>
 </footer>
 
@@ -247,10 +247,10 @@ footer a:hover{color:var(--ink)}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const img=(id,w,alt)=>`<img src="https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75" alt="${esc(alt)}" loading="lazy">`;
+const img=(id,w,alt)=>`<img src="${id.startsWith('/')?'/.netlify/images?url='+encodeURIComponent(id)+'&w='+w+'&q=75':`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`}" alt="${esc(alt)}" loading="lazy">`;
 
 const stories=[
-  ["1585060544812-6b45742d762f","Mobil på träbord","Stil & teknik","Mobilen som accessoar","Därför väljer allt fler en mindre telefon i stället för en större."],
+  ["/image.png","Fairphone (Gen. 6) i vitt, svart och grönt","Nyheter · Mobil","Android 17 rullar ut till Fairphone 6 och 6+","Fairphones snabbaste Android-uppdatering hittills. Appar startar snabbare och batteriet räcker längre i vila. Foto: Fairphone"],
   ["1587845323226-bad89242c735","Kiselskiva med mikrochip","Nyheter · Politik","Jensen Huang frågas ut av kongressen i dag","Nvidias tidigare vd intervjuas bakom stängda dörrar av tre utskott i representanthuset. Frågan gäller Kinas tillgång till Nvidias AI-chip."],
   ["1579586337278-3befd40fd17a","Smartklocka","Guider","Så får du ut mest av din träningsklocka","Pulszoner, sömn och återhämtning. Det här är värt att titta på."],
   ["1610378489608-d6fb6426dbbf","Bil på snöig väg","Elbil","Elbil i kyla: så mycket räckvidd tappar du","Vi körde tre elbilar i norrländsk vinter och mätte."]
@@ -258,7 +258,7 @@ const stories=[
 document.getElementById('stories').innerHTML=stories.map(([i,alt,k,h,p])=>`<a class="story" href="#"><div class="ph">${img(i,700,alt)}</div><span class="kicker">${esc(k)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></a>`).join('');
 
 const svep=[
-  ["07:40","EU:s AI-förordning fasas in. Det här betyder den för dig."],
+  ["Nu","Fairphone 6 och 6+ får Android 17. Uppdateringen kommer i vågor."],
   ["I dag","Jensen Huang förhörs av tre utskott i USA:s kongress. Nvidias chefsjurist i morgon."],
   ["09:02","Bredband: jämför innan bindningstiden går ut."],
   ["10:30","Elbil i kyla: så mycket räckvidd tappar du en kall morgon."]
