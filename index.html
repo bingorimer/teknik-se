@@ -124,7 +124,7 @@ footer a:hover{color:var(--ink)}
 
 /* Cart drawer */
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-size:14px;transition:transform .35s;z-index:30}
-.toast.on{transform:translate(-50%,0)}
+.toast{visibility:hidden}.toast.on{transform:translate(-50%,0);visibility:visible}
 
 @media(max-width:980px){.jgrid,.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.svep ol{grid-template-columns:repeat(2,minmax(0,1fr))}.perks{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.hd{grid-template-columns:auto 1fr}.hd nav{display:none}.hero .wrap,.feature,.svep,.nl .wrap{grid-template-columns:minmax(0,1fr)}.feature .art{order:-1}}
