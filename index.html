@@ -134,6 +134,7 @@ footer a:hover{color:var(--ink)}
 </style>
 </head>
 <body>
+<script>document.addEventListener('error',function(e){var i=e.target;if(i.tagName!=='IMG'||i.dataset.retry)return;i.dataset.retry=1;setTimeout(function(){i.src=i.src+(i.src.indexOf('?')>-1?'&':'?')+'r='+Date.now()},800)},true);</script>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -170,7 +171,7 @@ footer a:hover{color:var(--ink)}
 <section class="hero" id="magasinet" aria-label="Magasinet">
   <div class="wrap">
     <a class="ph" href="#" aria-label="Läs huvudartikeln">
-      <img src="https://images.unsplash.com/photo-1593784991251-92ded75ea290?auto=format&fit=crop&w=1600&q=75" alt="Platt-tv i ett vardagsrum" fetchpriority="high">
+      <img src="/foto/photo-1593784991251-92ded75ea290?auto=format&fit=crop&w=1600&q=75" alt="Platt-tv i ett vardagsrum" fetchpriority="high">
     </a>
     <div>
       <span class="kicker">Test · Tv</span>
@@ -207,7 +208,7 @@ footer a:hover{color:var(--ink)}
         <button class="btn" data-add="Hörlurar, Tyst">Köp · 3 490 kr</button>
         <a class="btn line" style="margin-left:8px" href="#">Läs testet</a>
       </div>
-      <div class="art"><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1000&q=75" alt="Svarta och silverfärgade hörlurar på vit yta" loading="lazy"></div>
+      <div class="art"><img src="/foto/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1000&q=75" alt="Svarta och silverfärgade hörlurar på vit yta" loading="lazy"></div>
     </article>
     <div class="pgrid" id="grid"></div>
     <div class="perks">
@@ -247,7 +248,7 @@ footer a:hover{color:var(--ink)}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const img=(id,w,alt)=>`<img src="${id.startsWith('/')?'/.netlify/images?url='+encodeURIComponent(id)+'&w='+w+'&q=75':`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`}" alt="${esc(alt)}" loading="lazy">`;
+const img=(id,w,alt)=>`<img src="${id.startsWith('/')?'/.netlify/images?url='+encodeURIComponent(id)+'&w='+w+'&q=75':`/foto/photo-${id}?auto=format&fit=crop&w=${w}&q=75`}" alt="${esc(alt)}" loading="lazy">`;
 
 const stories=[
   ["/image.png","Fairphone (Gen. 6) i vitt, svart och grönt","Nyheter · Mobil","Android 17 rullar ut till Fairphone 6 och 6+","Fairphones snabbaste Android-uppdatering hittills. Appar startar snabbare och batteriet räcker längre i vila. Foto: Fairphone"],
