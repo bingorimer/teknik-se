@@ -53,6 +53,9 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,3vw,40px);align-items:end}
 .ph{background:var(--stage);border-radius:4px;position:relative;overflow:hidden}
 .ph svg{display:block;width:100%;height:100%}
+.ph img,.art img{display:block;width:100%;height:100%;object-fit:cover}
+.badge[hidden]{display:none}
+.credit{font-size:12px;color:var(--mute);margin-top:6px}
 .hero .ph{aspect-ratio:16/11}
 .hero h1{font-family:Newsreader,Georgia,serif;font-size:clamp(36px,4.4vw,52px);font-weight:400;letter-spacing:-.01em;margin:12px 0 16px}
 .hero p{font-size:17px;color:var(--mute);max-width:42ch}
@@ -60,7 +63,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 
 .journal .sechd{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:14px;margin-bottom:28px;gap:16px;flex-wrap:wrap}
 .journal h2{font-family:Newsreader,Georgia,serif;font-size:clamp(30px,3.4vw,40px);font-weight:400}
-.jgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.jgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
 .story .ph{aspect-ratio:4/5;margin-bottom:14px}
 .story h3{font-family:Newsreader,Georgia,serif;font-size:23px;font-weight:400;line-height:1.2;margin-top:6px}
 .story p{font-size:15px;color:var(--mute);margin-top:6px}
@@ -89,7 +92,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .feature .art svg{width:100%;height:100%;display:block}
 .pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .prod{background:var(--card);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:6px;transition:transform .3s}
-.prod .art{aspect-ratio:1/1;margin:-4px -4px 10px}
+.prod .art{aspect-ratio:1/1;margin:-4px -4px 10px;border-radius:14px;overflow:hidden;background:var(--stage)}
 .prod .art svg{width:100%;height:100%}
 .prod .new{font-size:12px;font-weight:600;color:var(--accent)}
 .prod h3{font-size:19px;font-weight:600}
@@ -167,16 +170,7 @@ footer a:hover{color:var(--ink)}
 <section class="hero" id="magasinet" aria-label="Magasinet">
   <div class="wrap">
     <a class="ph" href="#" aria-label="Läs huvudartikeln">
-      <svg viewBox="0 0 700 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stilleben med hörlurar, högtalare och lampa på ett bord i vinterljus">
-        <defs><linearGradient id="win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-        <rect width="700" height="480" style="fill:var(--stage)"/>
-        <path d="M420 0H700V300Z" fill="url(#win)"/>
-        <rect x="0" y="352" width="700" height="128" fill="#d8d4cd"/>
-        <rect x="0" y="352" width="700" height="3" fill="#c3beb5"/>
-        <use href="#lamp" x="440" y="146" width="220" height="220"/>
-        <use href="#speaker" x="300" y="176" width="190" height="190"/>
-        <use href="#headphones" x="70" y="148" width="250" height="250"/>
-      </svg>
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1600&q=75" alt="Trådlösa hörlurar ovanifrån på ett ljust bord" fetchpriority="high">
     </a>
     <div>
       <span class="kicker">Magasinet · Ljud</span>
@@ -213,7 +207,7 @@ footer a:hover{color:var(--ink)}
         <button class="btn" data-add="Hörlurar, Tyst">Köp · 3 490 kr</button>
         <a class="btn line" style="margin-left:8px" href="#">Läs testet</a>
       </div>
-      <div class="art"><svg viewBox="0 0 200 200" role="img" aria-label="Hörlurar"><use href="#headphones" x="10" y="0" width="180" height="180"/></svg></div>
+      <div class="art"><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1000&q=75" alt="Svarta och silverfärgade hörlurar på vit yta" loading="lazy"></div>
     </article>
     <div class="pgrid" id="grid"></div>
     <div class="perks">
@@ -244,7 +238,7 @@ footer a:hover{color:var(--ink)}
       <div><h4>Shop</h4><ul><li><a href="#">Frakt och leverans</a></li><li><a href="#">Returer</a></li><li><a href="#">Betalning</a></li><li><a href="#">Kundservice</a></li></ul></div>
       <div><h4>Teknik.se</h4><ul><li><a href="#">Om oss</a></li><li><a href="#">Annonsera</a></li><li><a href="#">Kontakt</a></li><li><a href="#">Integritet</a></li></ul></div>
     </div>
-    <div class="legal small"><span>© 2026 Teknik.se</span><span>Skiss. Artiklar, produkter och priser är exempelinnehåll.</span></div>
+    <div class="legal small"><span>© 2026 Teknik.se</span><span>Skiss. Artiklar, produkter och priser är exempelinnehåll. Foton: Unsplash.</span></div>
   </div>
 </footer>
 
@@ -253,14 +247,15 @@ footer a:hover{color:var(--ink)}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const pic=(id,bg)=>`<svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label=""><rect width="200" height="200" fill="${bg}"/><use href="#${id}" x="22" y="18" width="156" height="156"/></svg>`;
+const img=(id,w,alt)=>`<img src="https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75" alt="${esc(alt)}" loading="lazy">`;
 
 const stories=[
-  ["phone","#d9cfc3","Stil & teknik","Mobilen som accessoar","Därför väljer allt fler en mindre telefon i stället för en större."],
-  ["laptop","#cfd3d6","Bäst i test","Bästa bärbara datorn för jobb och resa","Vi har testat tolv modeller. Tre klarar hela arbetsdagen på en laddning."],
-  ["watch","#e3d6cc","Guider","Så får du ut mest av din träningsklocka","Pulszoner, sömn och återhämtning. Det här är värt att titta på."]
+  ["1585060544812-6b45742d762f","Mobil på träbord","Stil & teknik","Mobilen som accessoar","Därför väljer allt fler en mindre telefon i stället för en större."],
+  ["1505330622279-bf7d7fc918f4","Bärbar dator bredvid lampa","Bäst i test","Bästa bärbara datorn för jobb och resa","Vi har testat tolv modeller. Tre klarar hela arbetsdagen på en laddning."],
+  ["1579586337278-3befd40fd17a","Smartklocka","Guider","Så får du ut mest av din träningsklocka","Pulszoner, sömn och återhämtning. Det här är värt att titta på."],
+  ["1610378489608-d6fb6426dbbf","Bil på snöig väg","Elbil","Elbil i kyla: så mycket räckvidd tappar du","Vi körde tre elbilar i norrländsk vinter och mätte."]
 ];
-document.getElementById('stories').innerHTML=stories.map(([i,bg,k,h,p])=>`<a class="story" href="#"><div class="ph">${pic(i,bg)}</div><span class="kicker">${esc(k)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></a>`).join('');
+document.getElementById('stories').innerHTML=stories.map(([i,alt,k,h,p])=>`<a class="story" href="#"><div class="ph">${img(i,700,alt)}</div><span class="kicker">${esc(k)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></a>`).join('');
 
 const svep=[
   ["07:40","EU:s AI-förordning fasas in. Det här betyder den för dig."],
@@ -272,12 +267,12 @@ document.getElementById('svep').innerHTML=svep.map(([t,x])=>`<li><time>${esc(t)}
 
 const cats=[["alla","Allt","headphones"],["ljud","Ljud","speaker"],["mobil","Mobil","phone"],["klocka","Klockor","watch"],["dator","Dator","laptop"],["hem","Hem","lamp"]];
 const prods=[
-  ["ljud","speaker","Högtalare, Sand","Rymligt ljud för hela rummet. Wifi och Bluetooth.",2990,true],
-  ["mobil","phone","Mobil, Kompakt","Liten skärm, stor kamera. Batteri för två dagar.",7990,false],
-  ["klocka","watch","Klocka, Terrakotta","Träning, sömn och puls. Sju dagars batteri.",3290,true],
-  ["dator","laptop","Bärbar dator, 14 tum","Tyst, lätt och en hel arbetsdag på batteri.",14990,false],
-  ["hem","lamp","Bordslampa, Smart","Varmt ljus som följer dygnet. Styrs från mobilen.",1490,false],
-  ["ljud","headphones","Hörlurar, Tyst","Brusreducering i toppklass. 30 timmars batteri.",3490,false]
+  ["ljud","1547052178-7f2c5a20c332","Högtalare, Grafit","Rymligt ljud för hela rummet. Wifi och Bluetooth.",2990,true],
+  ["mobil","1580910051074-3eb694886505","Mobil, Kompakt","Liten skärm, stor kamera. Batteri för två dagar.",7990,false],
+  ["klocka","1546868871-7041f2a55e12","Klocka, Sport","Träning, sömn och puls. Sju dagars batteri.",3290,true],
+  ["dator","1555960840-f536ae1e4e95","Bärbar dator, 14 tum","Tyst, lätt och en hel arbetsdag på batteri.",14990,false],
+  ["hem","1761384409444-2f8359d67a69","Smart högtalare, Vit","Röststyrning och musik i hela hemmet.",1490,false],
+  ["ljud","1618366712010-f4ae9c647dcb","Hörlurar, Tyst","Brusreducering i toppklass. 30 timmars batteri.",3490,false]
 ];
 const kr=n=>n.toLocaleString('sv-SE')+' kr';
 let cat='alla',cart=0;
@@ -285,7 +280,7 @@ const catEl=document.getElementById('cats'),grid=document.getElementById('grid')
 function renderCats(){catEl.innerHTML=cats.map(([k,l,i])=>`<button type="button" data-cat="${k}" aria-pressed="${k===cat}"><svg viewBox="0 0 200 200"><use href="#${i}"/></svg>${esc(l)}</button>`).join('')}
 function renderGrid(){
   const list=prods.filter(p=>cat==='alla'||p[0]===cat);
-  grid.innerHTML=list.length?list.map(([c,i,h,d,p,n])=>`<article class="prod"><div class="art"><svg viewBox="0 0 200 200" role="img" aria-label="${esc(h)}"><use href="#${i}" x="16" y="10" width="168" height="168"/></svg></div>${n?'<span class="new">Nyhet</span>':''}<h3>${esc(h)}</h3><p class="d">${esc(d)}</p><div class="row"><span class="pr">${kr(p)}</span><button class="btn sm" data-add="${esc(h)}">Köp</button></div></article>`).join(''):'<p class="empty">Inga produkter i den här kategorin än.</p>';
+  grid.innerHTML=list.length?list.map(([c,i,h,d,p,n])=>`<article class="prod"><div class="art">${img(i,600,h)}</div>${n?'<span class="new">Nyhet</span>':''}<h3>${esc(h)}</h3><p class="d">${esc(d)}</p><div class="row"><span class="pr">${kr(p)}</span><button class="btn sm" data-add="${esc(h)}">Köp</button></div></article>`).join(''):'<p class="empty">Inga produkter i den här kategorin än.</p>';
 }
 renderCats();renderGrid();
 catEl.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.dataset.cat;renderCats();renderGrid()});
