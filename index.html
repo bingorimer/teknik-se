@@ -170,7 +170,7 @@ footer a:hover{color:var(--ink)}
 <section class="hero" id="magasinet" aria-label="Magasinet">
   <div class="wrap">
     <a class="ph" href="#" aria-label="Läs huvudartikeln">
-      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1600&q=75" alt="Trådlösa hörlurar ovanifrån på ett ljust bord" fetchpriority="high">
+      <img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1505740420928-5e560c06d30e%3Ffit%3Dcrop%26w%3D1600&w=1600&q=75" alt="Trådlösa hörlurar ovanifrån på ett ljust bord" fetchpriority="high">
     </a>
     <div>
       <span class="kicker">Magasinet · Ljud</span>
@@ -207,7 +207,7 @@ footer a:hover{color:var(--ink)}
         <button class="btn" data-add="Hörlurar, Tyst">Köp · 3 490 kr</button>
         <a class="btn line" style="margin-left:8px" href="#">Läs testet</a>
       </div>
-      <div class="art"><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1000&q=75" alt="Svarta och silverfärgade hörlurar på vit yta" loading="lazy"></div>
+      <div class="art"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1583394838336-acd977736f90%3Ffit%3Dcrop%26w%3D1000&w=1000&q=75" alt="Svarta och silverfärgade hörlurar på vit yta" loading="lazy"></div>
     </article>
     <div class="pgrid" id="grid"></div>
     <div class="perks">
@@ -247,7 +247,7 @@ footer a:hover{color:var(--ink)}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const img=(id,w,alt)=>`<img src="https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75" alt="${esc(alt)}" loading="lazy">`;
+const img=(id,w,alt)=>`<img src="/.netlify/images?url=${encodeURIComponent('https://images.unsplash.com/photo-'+id+'?fit=crop&w='+w)}&w=${w}&q=75" alt="${esc(alt)}" loading="lazy">`;
 
 const stories=[
   ["1585060544812-6b45742d762f","Mobil på träbord","Stil & teknik","Mobilen som accessoar","Därför väljer allt fler en mindre telefon i stället för en större."],
